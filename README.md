@@ -1,20 +1,26 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# TypeMaster ⚡
 
-# Run and deploy your AI Studio app
+A premium, modern typing speed and accuracy training platform designed with a luxury, 3D-glassmorphism aesthetic.
 
-This contains everything you need to run your app locally.
+## ✨ Features
 
-View your app in AI Studio: https://ai.studio/apps/997fa592-0bef-4c1a-8d65-a3c100d82974
+*   **Premium Visual Experience:** Fully responsive glassmorphism design with a dynamic 3D particle background.
+*   **Performance First:** Built with native Canvas2D and React `requestAnimationFrame` hooks to ensure zero typing latency.
+*   **Advanced Analytics:** Tracks WPM (Gross & Net), accuracy, keystroke errors, and calculates performance tiers (Beginner to Master).
+*   **Detailed Dashboard & History:** View your lifetime stats, daily goals, personal bests, and export your session history to CSV.
+*   **Customization:** Switch between Dark/Light modes, adjust font sizes, and choose from 4 different acoustic mechanical keyboard sound profiles.
+*   **Progressive Web App (PWA):** Installable as a standalone desktop/mobile application with offline support.
 
-## Run Locally
+## 🚀 Tech Stack
 
-**Prerequisites:**  Node.js
+*   **Frontend:** React 19, TypeScript, Vite
+*   **Styling:** Tailwind CSS + Custom CSS Variables
+*   **Animations:** Framer Motion & Custom Canvas2D Engine
+*   **Icons & Charts:** Lucide React, Recharts
 
+## 🛠️ Local Development
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Clone the repository
+2. Run `npm install`
+3. Run `npm run dev` to start the development server
+4. Open `http://localhost:3000`
