@@ -1,0 +1,6 @@
+{
+  "name": "TypeMaster",
+  "description": "Improve your typing speed, accuracy and consistency with real-time statistics, customizable tests, and detailed performance tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
